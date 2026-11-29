@@ -312,6 +312,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0084-largest-rectangle-in-histogram](https://github.com/Het2208/DSA-Leetcode-/tree/master/0084-largest-rectangle-in-histogram) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Het2208/DSA-Leetcode-/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0155-min-stack](https://github.com/Het2208/DSA-Leetcode-/tree/master/0155-min-stack) |
+| [0225-implement-stack-using-queues](https://github.com/Het2208/DSA-Leetcode-/tree/master/0225-implement-stack-using-queues) |
 | [0234-palindrome-linked-list](https://github.com/Het2208/DSA-Leetcode-/tree/master/0234-palindrome-linked-list) |
 | [0678-valid-parenthesis-string](https://github.com/Het2208/DSA-Leetcode-/tree/master/0678-valid-parenthesis-string) |
 | [0739-daily-temperatures](https://github.com/Het2208/DSA-Leetcode-/tree/master/0739-daily-temperatures) |
@@ -356,6 +357,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0155-min-stack](https://github.com/Het2208/DSA-Leetcode-/tree/master/0155-min-stack) |
+| [0225-implement-stack-using-queues](https://github.com/Het2208/DSA-Leetcode-/tree/master/0225-implement-stack-using-queues) |
 ## Simulation
 |  |
 | ------- |
@@ -443,4 +445,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0678-valid-parenthesis-string](https://github.com/Het2208/DSA-Leetcode-/tree/master/0678-valid-parenthesis-string) |
+## Queue
+|  |
+| ------- |
+| [0225-implement-stack-using-queues](https://github.com/Het2208/DSA-Leetcode-/tree/master/0225-implement-stack-using-queues) |
 <!---LeetCode Topics End-->
